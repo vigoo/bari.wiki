@@ -5,3 +5,6 @@ Depends on all files in the **content** source set, using [[SourceSetDependencie
 
 ### Build dependencies ###
 Does not depend on any other *builder*.
+
+### Result ###
+The builder returns the set of content files copied to the target directory.
