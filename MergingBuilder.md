@@ -5,3 +5,6 @@ Depends on the union of all its sub-builders dependencies, using the [[MultipleD
 
 ### Build dependencies ###
 Depends on all its sub-builders.
+
+### Result ###
+Returns the union of the result of all its sub-builders.
