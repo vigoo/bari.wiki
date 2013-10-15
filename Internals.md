@@ -1,6 +1,3 @@
-Internals
-=========
-
 This page is a starting point for all the available *internal* documentation for **bari**.
 
 ## Core builders ##
