@@ -1,5 +1,7 @@
 The `AliasReferenceBuilder` is a [[reference builder|ReferenceBuilders]]. It is a placeholder for a set of other real references, given by a name.
 
+<center>![AliasReferenceBuilder](https://raw.github.com/vigoo/bari/master/doc/AliasReferenceBuilder.png)</center>
+
 ### Cache dependencies ###
 The builder depends on the set of *references* it holds together. This is done by [[ReferenceDependency]], combined using [[MultipleDependencies]].
 
