@@ -1,6 +1,6 @@
 The `ContentBuilder` copies the contents of a given project's **content** source set to the target directory.
 
-![ContentBuilder](https://raw.github.com/vigoo/bari/master/doc/ContentBuilder.png)
+<center>![ContentBuilder](https://raw.github.com/vigoo/bari/master/doc/ContentBuilder.png)</center>
 
 ### Cache dependencies ###
 Depends on all files in the **content** source set, using [[SourceSetDependencies]].
