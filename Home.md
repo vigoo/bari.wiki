@@ -1,1 +1,3 @@
-Welcome to the bari wiki!
+## Documentation
+[[Motivation]]
+[[Internals]]
