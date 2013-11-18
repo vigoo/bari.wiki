@@ -12,4 +12,5 @@ Bari tries to replace only the "bad parts" of Visual Studio.
 
 ### Links
 Here are some links to other sites describing some of the problems `bari` tries to solve:
+
 [How do professional Windows programmers stand Visual Studio?](http://therning.org/magnus/archives/1125)
