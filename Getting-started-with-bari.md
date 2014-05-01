@@ -16,4 +16,49 @@ The actual source code can always built with the latest release. After downloadi
 After running the above command, the `target/full` directory will hold the latest version of `bari`.
 
 # First project
+Let's start with a simple example, a single C# project that prints the usual _Hello world_. Create a new empty directory as the root of your experiment, then create the following directory structure with two empty files `suite.yaml` and `hello.cs`:
+
+    root
+      suite.yaml
+      src
+        Example1
+          HelloWorld
+           cs
+             hello.cs      
+
+Although this deep directory structure may look like an overkill for this simple hello-world project, `bari` gets a lot of information from directory structure which otherwise would have to be written in the build definition itself. 
+
+In this example, `root` holds a complete *suite*, in this case containing only one *module* called `Example1`. This module consists of a single *project*, `HelloWorld` which is built from a *C# source set* indicated by the `cs` directory.
+
+The `hello.cs` is a simple C# file:
+
+    using System;
+
+    namespace HelloWorld
+    {
+        public class Hello
+        {
+            public static void Main()
+            {
+                Console.WriteLine("Hello world!");
+            }
+        }
+     }
+
+If you don't provide any additional information, `bari build` would compile this single class to a _library_ in `target/Example1/HelloWorld.dll`. But we want an _executable_, so we have to write the *suite definition* as well.
+
+`suite.yaml` is a [YAML](http://www.yaml.org/) file defining all the information required to build the *suite* which cannot be inferred from the file system. For our example it would look like this:
+
+    ---
+    modules:
+      - name: Example1
+        projects:
+          - name: HelloWorld
+            type: executable
+
+That's all, now run `bari` and then the result with
+
+    bari build
+    target\Example1\HelloWorld.exe
+
 # Concepts
