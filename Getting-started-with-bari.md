@@ -66,3 +66,11 @@ That's all, now run `bari` and then the result with
     target\Example1\HelloWorld.exe
 
 # Concepts
+
+* `bari` works on [[suites|Suite]] 
+* It can execute [[commands|Command]]
+* A _suite_ consist of one or more [[modules|Module]]
+* Each module has one or more [[projects|Project]] and optionally some test projects
+* The _dependencies_ of a project are defined by [[references|Reference]]
+* A set of modules define a [[product|Product]]
+* The [[goal|Goal]] of the build can alter the properties of the projects
