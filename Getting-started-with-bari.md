@@ -32,6 +32,7 @@ In this example, `root` holds a complete *suite*, in this case containing only o
 
 The `hello.cs` is a simple C# file:
 
+```csharp
     using System;
 
     namespace HelloWorld
@@ -44,17 +45,20 @@ The `hello.cs` is a simple C# file:
             }
         }
      }
+```
 
 If you don't provide any additional information, `bari build` would compile this single class to a _library_ in `target/Example1/HelloWorld.dll`. But we want an _executable_, so we have to write the *suite definition* as well.
 
 `suite.yaml` is a [YAML](http://www.yaml.org/) file defining all the information required to build the *suite* which cannot be inferred from the file system. For our example it would look like this:
 
+```YAML
     ---
     modules:
       - name: Example1
         projects:
           - name: HelloWorld
             type: executable
+```
 
 That's all, now run `bari` and then the result with
 
