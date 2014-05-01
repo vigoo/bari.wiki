@@ -1,6 +1,7 @@
 ## Documentation
-[[Motivation]]
+The user guide for `bari` is available through the [[getting started|GettingStarted]] page.
 
-[[GettingStarted]]
-
+## Other pages (not finished)
 [[Internals]]
+
+[[Motivation]]
