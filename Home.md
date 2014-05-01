@@ -1,4 +1,6 @@
 ## Documentation
 [[Motivation]]
 
+[[GettingStarted]]
+
 [[Internals]]
