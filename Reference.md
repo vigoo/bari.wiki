@@ -6,5 +6,6 @@
 * [[Suite references|SuiteReference]]
 * [[GAC references|GACReference]]
 * [[Nuget references|NugetReference]]
+* [[File system repository references|FileSystemRepository]]
 
 ## Runtime references
