@@ -29,15 +29,15 @@ genExe = get_tool("fsrepo://MessageGenerator/*.*", "MessageGenerator.exe")
 
 results=[]
 for file in sourceSet:
-	print "Script is processing " + file
-	name = basename(file)
+    print "Script is processing " + file
+    name = basename(file)
 
-        # Opening each file in the source set and running the tool
-	with open(file, "r") as f:
-		msg="Hello " + f.read()		
-		cmd = genExe + ' "' + targetDir+'\\'+name+'.txt" "' + msg + '"'
-		os.system(cmd)
-                results.append(name+".txt")
+    # Opening each file in the source set and running the tool
+    with open(file, "r") as f:
+        msg="Hello " + f.read()		
+        cmd = genExe + ' "' + targetDir+'\\'+name+'.txt" "' + msg + '"'
+        os.system(cmd)
+        results.append(name+".txt")
 
 # Returning the generated files in results
 ```
