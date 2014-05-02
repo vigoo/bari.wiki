@@ -13,3 +13,5 @@
 [[Products|Product]]
 
 [[Goals|Goal]]
+
+[[Commands|Command]]
