@@ -17,7 +17,7 @@ The URI itself is no directly mapped to the directory structure of the _file sys
 
 This block is a _list_ of _patterns_, evaluated from top to bottom while trying to resolve a reference. The pattern must be a valid _path_, and it can contain the following placeholders:
 
-* `$ENVVAR` replaced to the value of `ENVVAR~ environment variable, if exists
+* `$ENVVAR` replaced to the value of `ENVVAR` environment variable, if exists
 * `%NAME` replaced with the name of the dependency
 * `%FILENAME` replaced with the requested file name, without extension
 * `%VERSION` replaced with the requested version, if any, otherwise with empty string
