@@ -10,7 +10,8 @@ For example if the project's root namespace is `Module.Test1` and the file is lo
 then the resource can be read as
 
 ```CSharp
-var bmp = new Bitmap(assembly.GetManifestResourceStream("Module.Test1.Images.test.png");
+var bmp = new Bitmap(
+    assembly.GetManifestResourceStream("Module.Test1.Images.test.png");
 ```
 
 ## WPF resources
@@ -23,7 +24,10 @@ Their name is also generated differently, instead of using `.` as separator, the
 and then it can be accessed as
 
 ```CSharp
-var imageUri = new Uri("pack://application:,,,/Test1;component/Images/test.png", UriKind.Absolute);
+var imageUri = new Uri(
+    "pack://application:,,,/Test1;component/Images/test.png", 
+    UriKind.Absolute);
+
 var bmp = new BitmapImage();
 bmp.BeginInit();
 bmp.UriSource = imageUri;
