@@ -25,3 +25,6 @@ The `resources` source set defines the [[embedded resources|EmbeddedResources]] 
 ### C# compiler options
 
 ### Special WPF properties
+The `wpf` block has the following properties:
+
+* `application-definition` is a _source set relative path_ to a `.xaml` file, which will be the application object of the WPF project. Typically this is a file called `app.xaml`. The difference in the generated project is that normal `.xaml` files are added as `Page`, while this particular file will be added as `ApplicationDefinition`.
