@@ -12,7 +12,7 @@ It is possible to create _source sets_ which are not supported by any of the bui
  * `cs` with the `.cs` and `.xaml` files
  * `manifest` holding the application's manifest (usually `app.manifest`)
  * `appconfig` holding the application's configuration file (usually `app.config`)
- * `resource` holding the [[embedded resources|EmbeddedResources]]
+ * `resources` holding the [[embedded resources|EmbeddedResources]]
 * [[F# projects]] can have
  * `fs` with the `.fs` files
 * [[C++ projects]] can have 
