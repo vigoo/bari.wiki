@@ -1,14 +1,14 @@
-When used without parameter, it builds every module in the *suite*. 
+When used without parameter, it builds every module in the [[suite|Suite]]. 
 Example: 
     
     bari build
 
-When used with a *module* or *product* name, it builds the specified module together with every required dependency of it.
+When used with a [[module|Module]] or [[product name|Product]], it builds the specified [[module|Module]] together with every required dependency of it.
 Example: 
 
     bari build HelloWorldModule
 
-When used with a *project* name prefixed by its module, it builds the specified project only, together with every required dependency of it.
+When used with a [[project|Project]] name prefixed by its [[module|Module]], it builds the specified [[project|Project]] only, together with every required dependency of it.
 Example: 
 
     bari build HelloWorldModule.HelloWorld
