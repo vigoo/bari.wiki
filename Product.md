@@ -12,6 +12,8 @@ products:
       - core
       - dotnetplugins
       - scripting
+    postprocessors:
+      - custom-postprocessor-1
 ```
 
 ## Post-processors
