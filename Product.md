@@ -13,3 +13,8 @@ products:
       - dotnetplugins
       - scripting
 ```
+
+## Post-processors
+_Post-processors_ perform additional changes on a product at the end of the [[build command|BuildCommand]].
+
+Currently the only supported _post-processor_ type is the [[python scripted post-processor|PythonScriptedPostProcessor]].
