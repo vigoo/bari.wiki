@@ -8,6 +8,8 @@
 * [[rebuild|RebuildCommand]] first _cleans_ the whole suite, then _builds_ it or its subset
 * [[test|TestCommand]] builds the suite and runs _unit tests_
 * [[vs|VsCommand]] generates Visual Studio solutions for the suite
+* [[pack|PackCommand]] packs a built product
+* [[selfupdate|SelfUpdateCommand]] updates bari from _NuGet_
 
 # Command line syntax
 `bari` has a simple command line interface of the following form:
