@@ -27,6 +27,14 @@ format. To specify a suite's version, use:
 version: 3.0.3.7
 ```
 
+### Copyright
+The suite's *copyright* is used as a default for [[modules|Module]] without their own copyright string. It will be used for .NET projects in [assembly copyright attributes](http://msdn.microsoft.com/en-us/library/system.reflection.assemblycopyrightattribute(v=vs.110).aspx).
+
+To specify a suite's copyright, use:
+
+```YAML
+copyright: (c) Daniel Vigovszky, 2014
+```
 ### Modules
 Every non-trivial suite has definitions for the [[modules|Module]] and [[projects|Project]] in it. The suite's `modules` section is a collection of module definitions. The syntax is the following:
 
@@ -53,6 +61,7 @@ For more details see the [[page about products|Product]].
 
 ### Others
 * [[Goals|Goal]] are also specified on suite level
+* [[SourceSetIgnoreLists|Ignore lists]] can be defined to skip files in [[source sets|SourceSet]]
 * [[Code contracts|CodeContracts]] plugin has suite level options
 * [[File system repositories|FileSystemRepository]] plugin requires its pattern definitions on suite level
 * [[Reference aliases|AliasReference]] are defined on suite level
