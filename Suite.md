@@ -61,7 +61,7 @@ For more details see the [[page about products|Product]].
 
 ### Others
 * [[Goals|Goal]] are also specified on suite level
-* [[SourceSetIgnoreLists|Ignore lists]] can be defined to skip files in [[source sets|SourceSet]]
+* [[Ignore lists|SourceSetIgnoreLists]] can be defined to skip files in [[source sets|SourceSet]]
 * [[Code contracts|CodeContracts]] plugin has suite level options
 * [[File system repositories|FileSystemRepository]] plugin requires its pattern definitions on suite level
 * [[Reference aliases|AliasReference]] are defined on suite level
