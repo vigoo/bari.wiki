@@ -3,4 +3,3 @@ Example:
 
     bari selfupdate
 
-_Known limitation_: bari has to be executed from a valid suite root, even if this command does not touch the suite itself.
