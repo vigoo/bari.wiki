@@ -1,4 +1,4 @@
-Suite is the root of all a `bari` _build environment_. It consists of [[modules|Module]], optionally [[product definitions|Product]] and [[goal definitions|Goal]] and other _suite-level properties_.
+Suite is the root of all `bari` _build environments_. It consists of [[modules|Module]], optionally [[product definitions|Product]] and [[goal definitions|Goal]] and other _suite-level properties_.
 
 # File system
 The _suite definition_ is always called `suite.yaml` and located in the _suite root_. `bari` uses the following subdirectories:
