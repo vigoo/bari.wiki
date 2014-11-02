@@ -65,3 +65,4 @@ For more details see the [[page about products|Product]].
 * [[Code contracts|CodeContracts]] plugin has suite level options
 * [[File system repositories|FileSystemRepository]] plugin requires its pattern definitions on suite level
 * [[Reference aliases|AliasReference]] are defined on suite level
+* [[Plugins|Plugins]] can be listed to extend bari's capabilities
