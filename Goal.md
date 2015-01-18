@@ -39,6 +39,14 @@ The goal hierarchy means that by setting `release-x64` the _active goal_, any of
 * `when x64:`
 * `when release-x64`
 
+### Default goal
+If the target goal was not set with the `--target` command line option, the default target goal is `debug`.
+This can be changed with the suite-level parameter `default-goal`, for example (together with the goal definition above):
+
+```yaml
+default-goal: debug-x64
+```
+
 ## Examples
 The conditional blocks can be used anywhere in the suite definition. The following example forces the C# compiler to either 32 or 64 bit based on the presence of `x86` or `x64` goals (the default is _any CPU_):
 
