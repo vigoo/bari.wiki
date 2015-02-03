@@ -4,7 +4,7 @@
 This guide helps installing `bari`, shows how a simple project looks like and has links for the more detailed documentation.
 
 # Installing bari
-`bari` currently requires _.NET 4_ and runs only on Windows. 
+`bari` currently requires _.NET 4_ and runs both on Windows and Mono.
 
 The first step is to download the [latest version](https://github.com/vigoo/bari/releases). Then simply unpack it somewhere and add it to the `PATH`.
 
