@@ -60,6 +60,17 @@ The `csharp` block has the following properties:
  
 * `warnings-as-error` is either `yes` in which case it means _all_ warnings are treated as errors, or a list of warning IDs to enable [specific warnings as errors](http://msdn.microsoft.com/en-us/library/406xhdz3.aspx)
 * `root-namespace` is the root namespace to be used by the project
+* `target-framework-version` can be one of the supported .NET framework versions:
+ * `2.0`
+ * `3.0`
+ * `3.5`
+ * `4.0`
+ * `4.5`
+ * `4.5.1`
+* `target-framework-profile` can be either
+ * `client` or
+ * `default`
+* `target-framework` is a combination of the framework version and profile, separated by a _dash_, for example `4.0-client`
 
 ### Special WPF properties
 The `wpf` block has the following properties:
